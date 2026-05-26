@@ -1,8 +1,5 @@
-# StudentVault — Secure Student Registration System
 
-A full-stack web application built with **React**, **Node.js**, **Express**, **TypeScript**, and **MongoDB** that implements **two-level AES-256 encryption** to securely store and manage student registration data.
-
-> Built as part of an academic assignment to demonstrate end-to-end encryption in a real-world CRUD application.
+Tech Stack
 
 ---
 
